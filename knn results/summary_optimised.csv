@@ -1,0 +1,7 @@
+Model Name,optimised
+k Value,1
+Distance Metric,cosine
+Total Samples,721
+Correct Predictions,688
+Accuracy (%),95.42
+Classes,"A, B, C, D, E, F, G, H, I, J"

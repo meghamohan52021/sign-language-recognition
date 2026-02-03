@@ -1,0 +1,7 @@
+Model Name,baseline
+k Value,3
+Distance Metric,euclidean
+Total Samples,721
+Correct Predictions,687
+Accuracy (%),95.28
+Classes,"A, B, C, D, E, F, G, H, I, J"

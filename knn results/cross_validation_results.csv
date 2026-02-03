@@ -1,0 +1,15 @@
+k,metric,cv_accuracy
+1,euclidean,94.76
+3,euclidean,94.76
+5,euclidean,94.76
+7,euclidean,94.21
+9,euclidean,94.00
+11,euclidean,94.27
+15,euclidean,93.96
+1,cosine,95.04
+3,cosine,94.66
+5,cosine,94.38
+7,cosine,94.87
+9,cosine,94.59
+11,cosine,94.38
+15,cosine,94.07
